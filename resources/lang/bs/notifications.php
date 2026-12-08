@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Obavijesti',
+    'eyebrow' => 'Novosti o vašem računu',
+    'description' => 'Pregledajte novosti o prijavama, aktivnostima zajednice i projektima.',
+    'empty' => 'Sve ste pregledali',
+    'empty_description' => 'Ovdje će se prikazivati nove obavijesti za vaš račun.',
+    'preferences' => 'Postavke obavijesti',
+    'preferences_description' => 'Odaberite kategorije obavijesti u aplikaciji koje želite primati.',
+    'save_preferences' => 'Sačuvaj postavke',
+    'preferences_saved' => 'Postavke obavijesti su sačuvane.',
+    'migration_required' => 'Pokrenite migraciju postavki obavijesti prije izmjene ovih opcija.',
+    'marked_all_read' => 'Sve obavijesti su označene kao pročitane.',
+    'mark_all_read' => 'Označi sve kao pročitano',
+    'mark_read' => 'Označi kao pročitano',
+    'unread_accessible' => ':count nepročitanih',
+    'open_related' => 'Otvori povezani sadržaj',
+    'reference' => 'Referenca: :reference',
+    'back' => 'Nazad na obavijesti',
+    'email_unavailable' => 'Slanje e-pošte nije omogućeno. U ovom okruženju poruke se samo bilježe; obavijesti se ne šalju e-poštom.',
+    'categories' => ['police_reports' => 'Policijske prijave', 'community_reports' => 'Prijave zajednice', 'volunteering' => 'Volontiranje', 'projects' => 'Projekti i kampanje', 'announcements' => 'Novosti platforme'],
+    'preference_help' => ['police_reports' => 'Potvrde i promjene statusa vaših policijskih prijava.', 'community_reports' => 'Potvrde i općinske promjene statusa.', 'volunteering' => 'Prijave za aktivnosti, novosti organizatora i priznanja.', 'projects' => 'Novosti o projektima zajednice i kampanjama.', 'announcements' => 'Opće obavijesti o platformi.'],
+    'messages' => ['police_report_submitted' => 'Vaša policijska prijava je poslana.', 'community_report_submitted' => 'Vaša prijava zajednice je poslana.', 'status_changed' => 'Status prijave je promijenjen u :status.', 'generic' => 'Imate novu obavijest: :event.'],
+];

@@ -1,0 +1,54 @@
+services:
+  mysql:
+    image: mysql:8.4.3
+    container_name: kosova360-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-police_connect}
+      MYSQL_USER: ${MYSQL_USER:-police_connect}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-police_connect}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+    ports:
+      - "127.0.0.1:${MYSQL_PORT:-3307}:3306"
+    volumes:
+      - kosova360-mysql-data:/var/lib/mysql
+      - ./docker/mysql/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - mysqladmin ping -h127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}" --silent
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  redis:
+    image: redis:8.2.11
+    container_name: kosova360-redis
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6379:6379"
+    command:
+      - redis-server
+      - /usr/local/etc/redis/redis.conf
+    volumes:
+      - kosova360-redis-data:/data
+      - ./docker/redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
+      - ./docker/redis/users.acl:/usr/local/etc/redis/users.acl:ro
+      - ./docker/redis/healthcheck.password:/run/secrets/redis-healthcheck-password:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          REDISCLI_AUTH="$$(cat /run/secrets/redis-healthcheck-password)"
+          redis-cli --user default ping 2>/dev/null | grep -qx PONG
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  kosova360-mysql-data:
+    name: kosova360-mysql-data
+  kosova360-redis-data:
+    name: kosova360-redis-data

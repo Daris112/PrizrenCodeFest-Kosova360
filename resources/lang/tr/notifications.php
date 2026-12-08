@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Bildirimler',
+    'eyebrow' => 'Hesap güncellemeleriniz',
+    'description' => 'Bildirimler, topluluk etkinlikleri ve projelerle ilgili güncellemeleri görüntüleyin.',
+    'empty' => 'Tüm güncellemeleri gördünüz',
+    'empty_description' => 'Hesabınızla ilgili yeni güncellemeler burada görünür.',
+    'preferences' => 'Bildirim tercihleri',
+    'preferences_description' => 'Almak istediğiniz uygulama içi bildirim kategorilerini seçin.',
+    'save_preferences' => 'Tercihleri kaydet',
+    'preferences_saved' => 'Bildirim tercihleriniz kaydedildi.',
+    'migration_required' => 'Bu ayarları değiştirmeden önce bildirim tercihleri veritabanı güncellemesini çalıştırın.',
+    'marked_all_read' => 'Tüm bildirimler okundu olarak işaretlendi.',
+    'mark_all_read' => 'Tümünü okundu olarak işaretle',
+    'mark_read' => 'Okundu olarak işaretle',
+    'unread_accessible' => ':count okunmamış',
+    'open_related' => 'İlgili öğeyi aç',
+    'reference' => 'Referans: :reference',
+    'back' => 'Bildirimlere dön',
+    'email_unavailable' => 'E-posta gönderimi etkin değil. Bu ortamda e-postalar yalnızca günlüğe kaydedilir; e-posta bildirimi gönderilmez.',
+    'categories' => ['police_reports' => 'Polis bildirimleri', 'community_reports' => 'Topluluk bildirimleri', 'volunteering' => 'Gönüllülük', 'projects' => 'Projeler ve kampanyalar', 'announcements' => 'Platform duyuruları'],
+    'preference_help' => ['police_reports' => 'Polis bildirimlerinizin alındı onayları ve durum değişiklikleri.', 'community_reports' => 'Alındı onayları ve belediye durum güncellemeleri.', 'volunteering' => 'Etkinlik kayıtları, düzenleyici güncellemeleri ve başarılar.', 'projects' => 'Topluluk projeleri ve kampanyalarla ilgili güncellemeler.', 'announcements' => 'Genel platform duyuruları.'],
+    'messages' => ['police_report_submitted' => 'Polis bildiriminiz gönderildi.', 'community_report_submitted' => 'Topluluk bildiriminiz gönderildi.', 'status_changed' => 'Bildirim durumu :status olarak değiştirildi.', 'generic' => 'Yeni bir güncelleme var: :event.'],
+];

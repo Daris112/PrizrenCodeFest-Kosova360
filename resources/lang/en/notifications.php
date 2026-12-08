@@ -1,0 +1,42 @@
+<?php
+
+return [
+    'title' => 'Notifications',
+    'eyebrow' => 'Your account updates',
+    'description' => 'View updates from reports, community activities, and projects.',
+    'empty' => 'You are all caught up',
+    'empty_description' => 'New updates for your account will appear here.',
+    'preferences' => 'Notification preferences',
+    'preferences_description' => 'Choose which in-app update categories you want to receive.',
+    'save_preferences' => 'Save preferences',
+    'preferences_saved' => 'Your notification preferences have been saved.',
+    'migration_required' => 'Run the notification preferences migration before changing these settings.',
+    'marked_all_read' => 'All notifications have been marked as read.',
+    'mark_all_read' => 'Mark all as read',
+    'mark_read' => 'Mark as read',
+    'unread_accessible' => ':count unread',
+    'open_related' => 'Open related item',
+    'reference' => 'Reference: :reference',
+    'back' => 'Back to notifications',
+    'email_unavailable' => 'Email delivery is not enabled. In this deployment, email is configured for logging only; no email notification is sent.',
+    'categories' => [
+        'police_reports' => 'Police reports',
+        'community_reports' => 'Community reports',
+        'volunteering' => 'Volunteering',
+        'projects' => 'Projects and campaigns',
+        'announcements' => 'Platform updates',
+    ],
+    'preference_help' => [
+        'police_reports' => 'Submission receipts and status changes for your police reports.',
+        'community_reports' => 'Submission receipts and municipal status changes.',
+        'volunteering' => 'Activity registrations, organizer updates, and achievements.',
+        'projects' => 'Community project and campaign updates.',
+        'announcements' => 'General platform update notices.',
+    ],
+    'messages' => [
+        'police_report_submitted' => 'Your police report was submitted.',
+        'community_report_submitted' => 'Your community report was submitted.',
+        'status_changed' => 'A report status changed to :status.',
+        'generic' => 'There is a new update: :event.',
+    ],
+];

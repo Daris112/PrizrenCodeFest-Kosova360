@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title' => 'Kosova360 arama',
+    'eyebrow' => 'Hizmetleri ve kamu bilgilerini bulun',
+    'description' => 'Kamuya açık bilgileri ve erişim yetkiniz olan içerikleri arayın.',
+    'query_label' => 'Arama terimleri',
+    'placeholder' => 'Bir bildirim referansı, belediye veya etkinlik deneyin',
+    'submit' => 'Ara',
+    'loading' => 'Öneriler aranıyor…',
+    'no_suggestions' => 'Öneri bulunamadı.',
+    'suggestions_error' => 'Öneriler geçici olarak kullanılamıyor. Aramayı yine de gönderebilirsiniz.',
+    'type_label' => 'Şurada ara',
+    'types' => ['all' => 'Tüm kategoriler', 'reports' => 'Erişebildiğim bildirimler', 'activities' => 'Gönüllülük etkinlikleri', 'projects' => 'Topluluk projeleri', 'announcements' => 'Kamu duyuruları', 'municipalities' => 'Belediyeler'],
+    'categories' => ['report' => 'Bildirim', 'community_report' => 'Kamuya açık topluluk bildirimi', 'activity' => 'Gönüllülük etkinliği', 'project' => 'Topluluk projesi', 'announcement' => 'Kamu duyurusu', 'municipality' => 'Belediye'],
+    'results_for' => '“:term” için sonuçlar',
+    'no_results' => 'Eşleşen sonuç bulunamadı',
+    'try_another' => 'Farklı anahtar kelimeler deneyin veya bazı filtreleri temizleyin.',
+    'open_result' => 'Sonucu aç',
+    'refine_for_pages' => 'Sayfalı sonuçlara göz atmak için yukarıdan bir kategori seçin.',
+    'municipality_description' => 'Belediye hizmetleri ve topluluk bilgileri.',
+    'all' => 'Tümü', 'reference' => 'Referans', 'category' => 'Kategori', 'status' => 'Durum',
+    'from' => 'Başlangıç tarihi', 'to' => 'Bitiş tarihi', 'sort' => 'Sıralama',
+    'newest' => 'Önce en yeni', 'oldest' => 'Önce en eski', 'soonest' => 'Önce en yakın tarih', 'latest' => 'Önce en son',
+    'apply' => 'Filtreleri uygula', 'clear' => 'Filtreleri temizle',
+];

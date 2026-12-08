@@ -1,0 +1,42 @@
+<?php
+
+return [
+    'title' => 'Njoftimet',
+    'eyebrow' => 'Përditësimet e llogarisë suaj',
+    'description' => 'Shikoni përditësimet për raportet, aktivitetet komunitare dhe projektet.',
+    'empty' => 'Jeni të përditësuar',
+    'empty_description' => 'Përditësimet e reja për llogarinë tuaj do të shfaqen këtu.',
+    'preferences' => 'Preferencat e njoftimeve',
+    'preferences_description' => 'Zgjidhni kategoritë e njoftimeve brenda platformës që dëshironi të merrni.',
+    'save_preferences' => 'Ruaj preferencat',
+    'preferences_saved' => 'Preferencat u ruajtën.',
+    'migration_required' => 'Ekzekutoni migrimin e preferencave të njoftimeve para se t’i ndryshoni këto cilësime.',
+    'marked_all_read' => 'Të gjitha njoftimet u shënuan si të lexuara.',
+    'mark_all_read' => 'Shënoji të gjitha si të lexuara',
+    'mark_read' => 'Shëno si të lexuar',
+    'unread_accessible' => ':count të palexuara',
+    'open_related' => 'Hap përmbajtjen përkatëse',
+    'reference' => 'Referenca: :reference',
+    'back' => 'Kthehu te njoftimet',
+    'email_unavailable' => 'Dërgimi me email nuk është aktiv. Në këtë mjedis, email-et regjistrohen vetëm në log; nuk dërgohet njoftim me email.',
+    'categories' => [
+        'police_reports' => 'Raportet policore',
+        'community_reports' => 'Raportet komunitare',
+        'volunteering' => 'Vullnetarizmi',
+        'projects' => 'Projektet dhe fushatat',
+        'announcements' => 'Përditësimet e platformës',
+    ],
+    'preference_help' => [
+        'police_reports' => 'Konfirmimet e dërgimit dhe ndryshimet e statusit të raporteve policore.',
+        'community_reports' => 'Konfirmimet dhe ndryshimet komunale të statusit.',
+        'volunteering' => 'Regjistrimet, njoftimet e organizatorëve dhe arritjet.',
+        'projects' => 'Përditësimet e projekteve dhe fushatave komunitare.',
+        'announcements' => 'Njoftime të përgjithshme për platformën.',
+    ],
+    'messages' => [
+        'police_report_submitted' => 'Raporti juaj policor u dërgua.',
+        'community_report_submitted' => 'Raporti juaj komunitar u dërgua.',
+        'status_changed' => 'Statusi i raportit ndryshoi në :status.',
+        'generic' => 'Ka një përditësim të ri: :event.',
+    ],
+];

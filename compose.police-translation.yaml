@@ -1,0 +1,31 @@
+name: kosova360-police-translation
+
+services:
+  police-translation:
+    image: libretranslate/libretranslate:v1.10.0
+    container_name: kosova360-police-translation
+    restart: unless-stopped
+    environment:
+      LT_HOST: 0.0.0.0
+      LT_PORT: 5000
+      LT_LOAD_ONLY: en,sq,tr
+      LT_UPDATE_MODELS: "false"
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - police-translation-models:/home/libretranslate/.local
+    healthcheck:
+      test:
+        - CMD
+        - ./venv/bin/python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/languages', timeout=5)"
+      interval: 20s
+      timeout: 8s
+      retries: 5
+      start_period: 120s
+
+volumes:
+  police-translation-models:
+    name: kosova360-police-translation-models
+    external: true

@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'municipality_required' => 'Select an active municipality before submitting this report.',
+    'pin_required' => 'Place a pin on the map before submitting this report.',
+    'panel_title' => 'Report validity',
+    'mark_invalid' => 'Mark report invalid',
+    'restore' => 'Restore report status',
+    'reason' => 'Reason',
+    'reason_help' => 'This reason will be added to the report history and sent to the reporter. Do not include confidential details.',
+    'confirm_invalidation' => 'I confirm this report should be marked invalid.',
+    'confirm_restoration' => 'I confirm this report should be restored to its previous status.',
+    'invalidate_button' => 'Confirm invalidation',
+    'restore_button' => 'Confirm restoration',
+    'invalidated' => 'The report was marked invalid and the reporter was notified.',
+    'restored' => 'The report was restored to its previous status.',
+    'invalid_status' => 'Invalid',
+    'restored_history' => 'Report restored to its previous status.',
+    'notification' => 'Report :reference was marked invalid. Reason: :reason',
+    'archive_title' => 'Invalidated reports archive',
+    'archive_description' => 'Reports here are hidden from active lists and public pages.',
+    'archive_empty' => 'There are no invalidated reports in this archive.',
+    'back_to_archive' => 'Back to invalidated reports',
+    'back_to_reports' => 'Back to active reports',
+    'invalid_reason' => 'Invalidation reason',
+    'already_invalidated' => 'This report is already invalidated. No additional changes were made.',
+];

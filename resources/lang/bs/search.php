@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title' => 'Pretraga Kosova360',
+    'eyebrow' => 'Pronađite usluge i javne informacije',
+    'description' => 'Pretražite javne informacije i sadržaj kojem imate pravo pristupa.',
+    'query_label' => 'Pojmovi za pretragu',
+    'placeholder' => 'Unesite referencu prijave, općinu ili aktivnost',
+    'submit' => 'Pretraži',
+    'loading' => 'Traženje prijedloga…',
+    'no_suggestions' => 'Nema prijedloga.',
+    'suggestions_error' => 'Prijedlozi trenutno nisu dostupni. I dalje možete pokrenuti pretragu.',
+    'type_label' => 'Pretraži unutar',
+    'types' => ['all' => 'Sve kategorije', 'reports' => 'Prijave kojima mogu pristupiti', 'activities' => 'Volonterske aktivnosti', 'projects' => 'Projekti zajednice', 'announcements' => 'Javne obavijesti', 'municipalities' => 'Općine'],
+    'categories' => ['report' => 'Prijava', 'community_report' => 'Javna prijava zajednice', 'activity' => 'Volonterska aktivnost', 'project' => 'Projekt zajednice', 'announcement' => 'Javna obavijest', 'municipality' => 'Općina'],
+    'results_for' => 'Rezultati za „:term“',
+    'no_results' => 'Nema rezultata koji odgovaraju pretrazi',
+    'try_another' => 'Pokušajte s drugim ključnim riječima ili uklonite neke filtere.',
+    'open_result' => 'Otvori rezultat',
+    'refine_for_pages' => 'Odaberite kategoriju iznad da biste pregledali rezultate po stranicama.',
+    'municipality_description' => 'Općinske usluge i informacije zajednice.',
+    'all' => 'Sve', 'reference' => 'Referenca', 'category' => 'Kategorija', 'status' => 'Status',
+    'from' => 'Datum od', 'to' => 'Datum do', 'sort' => 'Poredaj prema',
+    'newest' => 'Prvo najnovije', 'oldest' => 'Prvo najstarije', 'soonest' => 'Prvo najskorije', 'latest' => 'Prvo posljednje',
+    'apply' => 'Primijeni filtere', 'clear' => 'Očisti filtere',
+];

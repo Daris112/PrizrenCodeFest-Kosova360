@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Police Connect Kosovo crest</title>
+  <defs>
+    <linearGradient id="shield" x1="13" y1="8" x2="98" y2="119" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2c85ff"/>
+      <stop offset="1" stop-color="#082c6a"/>
+    </linearGradient>
+  </defs>
+  <path d="M56 4 103 20v39c0 28-18 51-47 65C27 110 9 87 9 59V20L56 4Z" fill="url(#shield)" stroke="#ffd37b" stroke-width="4"/>
+  <path d="M56 13 94 26v33c0 23-14 42-38 54-24-12-38-31-38-54V26l38-13Z" stroke="#fff" stroke-opacity=".48" stroke-width="1.5"/>
+  <path d="m56 27 4.4 9 9.9 1.4-7.1 6.9 1.7 9.8-8.9-4.7-8.9 4.7 1.7-9.8-7.1-6.9 9.9-1.4L56 27Z" fill="#ffd37b"/>
+  <path d="M35 65h42M39 74h34M45 83h22" stroke="#fff" stroke-linecap="round" stroke-width="4"/>
+  <path d="m43 99 13 7 13-7" stroke="#70d8ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</svg>
